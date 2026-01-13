@@ -10,6 +10,9 @@ import FAQ from './components/FAQ';
 import Contact from './components/Contact';
 import BookingModal from './components/BookingModal';
 
+import TrustStrip from './components/TrustStrip';
+import WhatsAppButton from './components/WhatsAppButton';
+
 const App: React.FC = () => {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
 
@@ -21,6 +24,7 @@ const App: React.FC = () => {
       <Navbar onBookClick={openBooking} />
       <main>
         <Hero onBookClick={openBooking} />
+        <TrustStrip />
         <Philosophy onBookClick={openBooking} />
         <Services />
         <Gallery />
@@ -29,8 +33,9 @@ const App: React.FC = () => {
         <FAQ />
       </main>
       <Contact onBookClick={openBooking} />
-      
+
       <BookingModal isOpen={isBookingOpen} onClose={closeBooking} />
+      <WhatsAppButton />
     </div>
   );
 };

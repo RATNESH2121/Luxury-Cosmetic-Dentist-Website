@@ -31,22 +31,22 @@ const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
   ];
 
   return (
-    <nav 
+    <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 border-b border-white/0 
       ${isScrolled ? 'bg-luxury-black/90 backdrop-blur-md border-white/5 py-4' : 'bg-transparent py-8'}`}
     >
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
         {/* Logo */}
         <a href="#" onClick={scrollToTop} className="flex flex-col group cursor-pointer">
-          <span className="font-serif text-2xl md:text-3xl text-gold-200 tracking-wider group-hover:text-white transition-colors">AURUM</span>
-          <span className="text-[0.6rem] uppercase tracking-[0.3em] text-zinc-400 text-center group-hover:text-gold-400 transition-colors">Dental Aesthetics</span>
+          <span className="font-serif text-2xl md:text-3xl text-gold-200 tracking-wider group-hover:text-white transition-colors">VEDA</span>
+          <span className="text-[0.6rem] uppercase tracking-[0.3em] text-zinc-400 text-center group-hover:text-gold-400 transition-colors">Dental Studio</span>
         </a>
 
         {/* Desktop Links */}
         <div className="hidden md:flex items-center space-x-10">
           {navLinks.map((link) => (
-            <a 
-              key={link.name} 
+            <a
+              key={link.name}
               href={link.href}
               className="text-sm uppercase tracking-widest text-zinc-300 hover:text-gold-300 transition-colors font-light relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-px after:bg-gold-400 after:transition-all hover:after:w-full"
             >
@@ -59,7 +59,7 @@ const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
         </div>
 
         {/* Mobile Toggle */}
-        <button 
+        <button
           className="md:hidden text-zinc-200"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
@@ -70,9 +70,9 @@ const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
       {/* Mobile Menu Overlay */}
       {mobileMenuOpen && (
         <div className="md:hidden absolute top-full left-0 w-full bg-luxury-black border-b border-white/10 py-8 px-6 flex flex-col space-y-6 animate-fade-in-down h-screen z-50">
-           {navLinks.map((link) => (
-            <a 
-              key={link.name} 
+          {navLinks.map((link) => (
+            <a
+              key={link.name}
               href={link.href}
               onClick={() => setMobileMenuOpen(false)}
               className="text-2xl font-serif text-zinc-300 hover:text-gold-300 transition-colors border-b border-white/5 pb-4"
@@ -80,7 +80,7 @@ const Navbar: React.FC<NavbarProps> = ({ onBookClick }) => {
               {link.name}
             </a>
           ))}
-           <Button variant="primary" className="w-full mt-4" onClick={() => { setMobileMenuOpen(false); onBookClick(); }}>
+          <Button variant="primary" className="w-full mt-4" onClick={() => { setMobileMenuOpen(false); onBookClick(); }}>
             Request Appointment
           </Button>
         </div>

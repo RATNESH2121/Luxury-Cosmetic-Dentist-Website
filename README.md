@@ -1,20 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Veda Dental Studio
 
-# Run and deploy your AI Studio app
+Experience the pinnacle of aesthetic dentistry at Veda Dental Studio. Merging science, art, and luxury hospitality to define the future of cosmetic dentistry in India.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1_m3pmK6knXRi4YpXsayWPN3ThBrfP5KT
+- **Premium Design**: Luxurious dark-themed UI with gold accents.
+- **Responsive**: Fully optimized for all devices.
+- **Contact Integration**: Integrated WhatsApp floating button and contact details.
+- **Trust Factors**: Showcasing experience, ISO certification, and patient testimonials.
+
+## Tech Stack
+
+- **Framework**: React + Vite
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
-
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Build for production:
+   ```bash
+   npm run build
+   ```

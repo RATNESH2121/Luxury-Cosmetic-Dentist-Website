@@ -1,85 +1,91 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aurum Dental Aesthetics | Premium Cosmetic Dentistry</title>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Manrope:wght@200;300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              gold: {
-                100: '#F9F1D8',
-                200: '#F0E2B6',
-                300: '#E6CF8B',
-                400: '#D4AF37', // Standard Gold
-                500: '#AA8C2C',
-                600: '#806820',
-                900: '#2A220A',
-              },
-              luxury: {
-                black: '#0A0A0A',
-                charcoal: '#121212',
-                panel: '#1A1A1A',
-              }
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veda Dental Studio | Premium Cosmetic Dentistry</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Manrope:wght@200;300;400;500;600&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: {
+              100: '#F9F1D8',
+              200: '#F0E2B6',
+              300: '#E6CF8B',
+              400: '#D4AF37', // Standard Gold
+              500: '#AA8C2C',
+              600: '#806820',
+              900: '#2A220A',
             },
-            fontFamily: {
-              serif: ['"Cormorant Garamond"', 'serif'],
-              sans: ['"Manrope"', 'sans-serif'],
-              script: ['"Great Vibes"', 'cursive'],
-            },
-            backgroundImage: {
-              'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-              'gold-gradient': 'linear-gradient(135deg, #F0E2B6 0%, #D4AF37 50%, #AA8C2C 100%)',
+            luxury: {
+              black: '#0A0A0A',
+              charcoal: '#121212',
+              panel: '#1A1A1A',
             }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Manrope"', 'sans-serif'],
+            script: ['"Great Vibes"', 'cursive'],
+          },
+          backgroundImage: {
+            'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+            'gold-gradient': 'linear-gradient(135deg, #F0E2B6 0%, #D4AF37 50%, #AA8C2C 100%)',
           }
         }
       }
-    </script>
-    <style>
-      /* Smooth scrolling offset for fixed header */
-      html {
-        scroll-padding-top: 100px;
-      }
+    }
+  </script>
+  <style>
+    /* Smooth scrolling offset for fixed header */
+    html {
+      scroll-padding-top: 100px;
+    }
 
-      /* Custom scrollbar for premium feel */
-      ::-webkit-scrollbar {
-        width: 8px;
-      }
-      ::-webkit-scrollbar-track {
-        background: #0A0A0A;
-      }
-      ::-webkit-scrollbar-thumb {
-        background: #333;
-        border-radius: 4px;
-      }
-      ::-webkit-scrollbar-thumb:hover {
-        background: #555;
-      }
-      
-      .text-gold-gradient {
-        background: linear-gradient(to right, #F9F1D8, #D4AF37, #F9F1D8);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-size: 200% auto;
-        animation: shine 5s linear infinite;
-      }
+    /* Custom scrollbar for premium feel */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
 
-      @keyframes shine {
-        to {
-          background-position: 200% center;
-        }
+    ::-webkit-scrollbar-track {
+      background: #0A0A0A;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #555;
+    }
+
+    .text-gold-gradient {
+      background: linear-gradient(to right, #F9F1D8, #D4AF37, #F9F1D8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+      animation: shine 5s linear infinite;
+    }
+
+    @keyframes shine {
+      to {
+        background-position: 200% center;
       }
-    </style>
+    }
+  </style>
   <script type="importmap">
 {
   "imports": {
@@ -91,7 +97,10 @@
 }
 </script>
 </head>
-  <body class="bg-luxury-black text-zinc-300 font-sans antialiased selection:bg-gold-500 selection:text-white">
-    <div id="root"></div>
-  </body>
+
+<body class="bg-luxury-black text-zinc-300 font-sans antialiased selection:bg-gold-500 selection:text-white">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
 </html>
